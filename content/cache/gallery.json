@@ -1,6 +1,33 @@
 {
   "news": [
     {
+      "slug": "praise-night",
+      "title": {
+        "ko": "청년 찬양 예배",
+        "en": "Praise Night"
+      },
+      "created": "2026-11-28T17:31:49.233Z",
+      "modified": "2026-11-28T17:31:49.233Z",
+      "date": "2026-11-28",
+      "photos": [
+        {
+          "id": "1fgM3EFAdTkkDTDehD3EEvGwIGODbeaY7",
+          "name": "청년 찬양 집회.png",
+          "modified": "2026-11-28T17:30:48.695Z",
+          "thumbnail": {
+            "path": "/images/gallery/news/praise-night/1fgM3EFAdTkkDTDehD3EEvGwIGODbeaY7-w600.png",
+            "width": 600,
+            "height": 750
+          },
+          "full": {
+            "path": "/images/gallery/news/praise-night/1fgM3EFAdTkkDTDehD3EEvGwIGODbeaY7-w1600.png",
+            "width": 1080,
+            "height": 1350
+          }
+        }
+      ]
+    },
+    {
       "slug": "bazaar",
       "title": {
         "ko": "바자회",
