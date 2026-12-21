@@ -1,6 +1,33 @@
 {
   "news": [
     {
+      "slug": "christmas",
+      "title": {
+        "ko": "크리스마스",
+        "en": "Christmas"
+      },
+      "created": "2026-12-21T20:09:59.734Z",
+      "modified": "2026-12-21T20:09:59.734Z",
+      "date": "2026-12-21",
+      "photos": [
+        {
+          "id": "15THTZR-ezkNPPnEtt3q2s-BQVBPdOjZN",
+          "name": "TalkMedia_ePQplbOVlWFr.png.png",
+          "modified": "2026-12-17T21:34:14.000Z",
+          "thumbnail": {
+            "path": "/images/gallery/news/christmas/15THTZR-ezkNPPnEtt3q2s-BQVBPdOjZN-w600.png",
+            "width": 600,
+            "height": 776
+          },
+          "full": {
+            "path": "/images/gallery/news/christmas/15THTZR-ezkNPPnEtt3q2s-BQVBPdOjZN-w1600.png",
+            "width": 1545,
+            "height": 1999
+          }
+        }
+      ]
+    },
+    {
       "slug": "praise-night",
       "title": {
         "ko": "청년 찬양 예배",
