@@ -1,6 +1,33 @@
 {
   "news": [
     {
+      "slug": "new-year-service",
+      "title": {
+        "ko": "송구영신예배",
+        "en": "New Year Service"
+      },
+      "created": "2026-12-28T22:03:24.214Z",
+      "modified": "2026-12-28T22:03:24.214Z",
+      "date": "2026-12-28",
+      "photos": [
+        {
+          "id": "1iqA4ofV03HyEV8qiyhYHT5xXKoyJcmUK",
+          "name": "송구영신예배 광고 - 2026-12-31.png",
+          "modified": "2026-12-28T22:00:52.488Z",
+          "thumbnail": {
+            "path": "/images/gallery/news/new-year-service/1iqA4ofV03HyEV8qiyhYHT5xXKoyJcmUK-w600.png",
+            "width": 600,
+            "height": 750
+          },
+          "full": {
+            "path": "/images/gallery/news/new-year-service/1iqA4ofV03HyEV8qiyhYHT5xXKoyJcmUK-w1600.png",
+            "width": 1080,
+            "height": 1350
+          }
+        }
+      ]
+    },
+    {
       "slug": "christmas",
       "title": {
         "ko": "크리스마스",
